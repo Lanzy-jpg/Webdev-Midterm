@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basics of Git </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+ 
+  <nav class="bg-black text-white p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="font-bold text-lg hover:underline"> GIT </a>
+      <div class="space-x-4 text-sm">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="html.html" class="hover:underline">HTML</a>
+        <a href="css.html" class="hover:underline">CSS</a>
+        <a href="git.html" class="font-semibold underline">Git</a>
+        <a href="tailwind.html" class="hover:underline">Tailwind</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <header class="text-center py-6">
+    <h1 class="text-3xl font-bold text-gray-900">Basics of Git</h1>
+    <p class="italic text-gray-600">Keep track of your code like a pro!</p>
+  </header>
+
+ 
+  <main class="max-w-3xl mx-auto bg-white p-6 rounded-xl shadow">
+    <h2 class="text-2xl font-semibold text-gray-800 mb-4">Git Commands & Basics</h2>
+
+    <p class="mb-4"><strong>1. What is Git?</strong><br>
+    <strong>Git</strong> is a version control system that helps you track changes in your code and collaborate with others.</p>
+
+    <p class="mb-4"><strong>2. Initialize a Repository</strong><br>
+    Use this command to start tracking your project:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git init
+    </pre>
+
+    <p class="mb-4"><strong>3. Check Status</strong><br>
+    See what’s going on inside your project:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git status
+    </pre>
+
+    <p class="mb-4"><strong>4. Add Files</strong><br>
+    Stage changes before committing:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git add .
+    </pre>
+
+    <p class="mb-4"><strong>5. Commit Changes</strong><br>
+    Save your progress with a message:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git commit -m "Initial commit"
+    </pre>
+
+    <p class="mb-4"><strong>6. Connect to Remote</strong><br>
+    Link your project to GitHub:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git remote add origin https://github.com/username/repo.git
+    </pre>
+
+    <p class="mb-4"><strong>7. Push to GitHub</strong><br>
+    Upload your work online:</p>
+    <pre class="bg-gray-900 text-white p-4 rounded text-sm overflow-x-auto">
+git push -u origin main
+    </pre>
+
+    <p class="mt-4 text-center text-gray-700 font-medium">Git helps you keep your code safe, organized, and easy to share </p>
+  </main>
+
+  
+  <footer class="text-center text-white bg-black mt-8 p-4 rounded-t-xl">
+    <p>© 2025 Git Basics | Made by Lanz Abrau </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basics of HTML </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-50 text-gray-800 font-sans">
+
+  <nav class="bg-blue-600 text-white p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="font-bold text-lg hover:underline"> HTML </a>
+      <div class="space-x-4 text-sm">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="html.html" class="font-semibold underline">HTML</a>
+        <a href="css.html" class="hover:underline">CSS</a>
+        <a href="git.html" class="hover:underline">Git</a>
+        <a href="tailwind.html" class="hover:underline">Tailwind</a>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <header class="text-center py-6">
+    <h1 class="text-3xl font-bold text-blue-700">Basics of HTML </h1>
+    <p class="italic text-gray-600">Cute short notes for web dev learners!</p>
+  </header>
+
+
+  <main class="max-w-3xl mx-auto bg-white p-6 rounded-xl shadow">
+    <h2 class="text-2xl font-semibold text-blue-600 mb-4">HTML Topics</h2>
+
+    <p class="mb-4"><strong>1. Headings and Paragraphs</strong><br>
+    HTML uses &lt;h1&gt; to &lt;h6&gt; for titles and &lt;p&gt; for text content.</p>
+    <h1 class="text-2xl font-bold text-blue-700">This is an H1</h1>
+    <p>This is a paragraph example!</p>
+
+    <p class="mt-4"><strong>2. Lists</strong><br>
+    Use &lt;ul&gt; for bullets and &lt;ol&gt; for numbers:</p>
+    <ul class="list-disc list-inside">
+      <li>Sun</li><li>Moon</li><li>Stars</li>
+    </ul>
+
+    <p class="mt-4"><strong>3. Images</strong><br>
+    Add pictures using the &lt;img&gt; tag:</p>
+    <img src="https://www.devopsschool.com/blog/wp-content/uploads/2022/03/html.jpg" alt="Kitten" class="rounded shadow">
+
+    <p class="mt-4"><strong>4. Links</strong><br>
+    Use &lt;a&gt; to add clickable links:</p>
+    <a href="https://www.google.com" target="_blank" class="text-blue-600 underline">Visit Google </a>
+
+    <p class="mt-4"><strong>5. Tables</strong><br>
+    Organize data using &lt;table&gt;, &lt;tr&gt;, and &lt;td&gt;:</p>
+    <table class="border mt-2 text-sm">
+      <tr><th class="border px-2">Tag</th><th class="border px-2">Use</th></tr>
+      <tr><td class="border px-2">&lt;table&gt;</td><td class="border px-2">Table</td></tr>
+      <tr><td class="border px-2">&lt;tr&gt;</td><td class="border px-2">Row</td></tr>
+      <tr><td class="border px-2">&lt;td&gt;</td><td class="border px-2">Cell</td></tr>
+    </table>
+
+    <p class="mt-4"><strong>6. Forms</strong><br>
+    Collect user info using inputs and buttons:</p>
+    <form class="space-y-2 mt-2">
+      <input type="text" placeholder="Your name" class="border p-2 w-full rounded">
+      <input type="email" placeholder="Your email" class="border p-2 w-full rounded">
+      <button class="bg-blue-600 text-white px-4 py-2 rounded">Submit </button>
+    </form>
+  </main>
+
+
+  <footer class="text-center text-white bg-blue-600 mt-8 p-4 rounded-t-xl">
+    <p>© 2025 HTML Basics | Made by Lanz Abrau</p>
+  </footer>
+
+</body>
+</html>

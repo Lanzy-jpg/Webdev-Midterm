@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> TAILWIND </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+
+  <nav class="bg-blue-900 text-white p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="index.html" class="font-bold text-lg hover:underline"> TAILWIND</a>
+      <div class="space-x-4 text-sm">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="html.html" class="hover:underline">HTML</a>
+        <a href="css.html" class="hover:underline">CSS</a>
+        <a href="git.html" class="hover:underline">Git</a>
+        <a href="tailwind.html" class="font-semibold underline">Tailwind</a>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <header class="text-center py-6">
+    <h1 class="text-3xl font-bold text-blue-800">Basics of Tailwind CSS </h1>
+    <p class="italic text-gray-600">A fast way to design beautiful websites!</p>
+  </header>
+
+ 
+  <main class="max-w-3xl mx-auto bg-white p-6 rounded-xl shadow">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-4">Tailwind Topics</h2>
+
+    <p class="mb-4"><strong>1. What is Tailwind CSS?</strong><br>
+    <strong>Tailwind CSS</strong> is a utility-first CSS framework that lets you style elements directly in your HTML using class names.</p>
+
+    <p class="mb-4"><strong>2. Example of Tailwind Styling</strong></p>
+    <pre class="bg-gray-900 text-green-300 p-4 rounded text-sm overflow-x-auto">
+&lt;button class="bg-blue-500 text-white px-4 py-2 rounded"&gt;
+  Click Me
+&lt;/button&gt;
+    </pre>
+    <button class="bg-blue-500 text-white px-4 py-2 rounded mt-2 hover:bg-blue-600 transition">Click Me</button>
+
+    <p class="mt-4"><strong>3. Responsive Design</strong><br>
+    Tailwind makes it easy to adjust layouts for all screen sizes using prefixes like <code>sm:</code>, <code>md:</code>, and <code>lg:</code>.</p>
+    <pre class="bg-gray-900 text-green-300 p-4 rounded text-sm overflow-x-auto">
+&lt;div class="text-center md:text-left"&gt;Responsive Text&lt;/div&gt;
+    </pre>
+    <div class="text-center md:text-left bg-blue-100 p-2 rounded">Responsive Text Example</div>
+
+    <p class="mt-4"><strong>4. Custom Colors</strong><br>
+    You can use Tailwind’s wide color palette for quick designs.</p>
+    <div class="flex gap-2 mt-2">
+      <div class="bg-cyan-400 w-10 h-10 rounded"></div>
+      <div class="bg-blue-400 w-10 h-10 rounded"></div>
+      <div class="bg-indigo-400 w-10 h-10 rounded"></div>
+    </div>
+
+    <p class="mt-6 text-center text-blue-700 font-medium">Tailwind helps you build fast, modern, and beautiful websites /p>
+  </main>
+
+  <footer class="text-center text-white bg-blue-900 mt-8 p-4 rounded-t-xl">
+    <p>© 2025 Tailwind Basics | Made by Lanz Abrau</p>
+  </footer>
+
+</body>
+</html>
